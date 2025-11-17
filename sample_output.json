@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "total_files": 35,
+    "file_types": {
+      ".sql": 34,
+      ".md": 1
+    },
+    "total_size_bytes": 9876543,
+    "file_paths": [
+      "README.md",
+      "mysql-sakila-db/mysql-sakila-schema.sql",
+      "mysql-sakila-db/mysql-sakila-insert-data.sql",
+      "postgres-sakila-db/postgres-sakila-schema.sql"
+    ]
+  },
+  "project_overview": {
+    "summary": "The Sakila project is a sample database that represents a DVD rental store business. It was originally developed by MySQL AB to provide a standard database for testing and demonstration purposes. The database includes tables for actors, films, customers, rentals, payments, and staff, along with their relationships. The project provides implementations for multiple database systems including MySQL, PostgreSQL, Oracle, SQL Server, SQLite, and others, making it a versatile resource for learning SQL and database concepts across different platforms.",
+    "key_points": [
+      "Multi-database support (MySQL, PostgreSQL, Oracle, SQL Server, SQLite, etc.)",
+      "Comprehensive DVD rental store schema with 16+ tables",
+      "Includes schema definitions, sample data, and maintenance scripts",
+      "Demonstrates foreign key relationships, views, and stored procedures",
+      "Well-normalized relational database design"
+    ]
+  },
+  "files": [
+    {
+      "file": "mysql-sakila-db/mysql-sakila-schema.sql",
+      "status": "success",
+      "tokens_used": 4523,
+      "analysis": {
+        "purpose": "Defines the complete database schema for the Sakila DVD rental store in MySQL, including all tables, indexes, foreign keys, views, and stored procedures.",
+        "components": [
+          "actor table - stores actor information",
+          "film table - stores film/movie details",
+          "film_actor table - many-to-many relationship between films and actors",
+          "customer table - customer information and preferences",
+          "rental table - rental transactions",
+          "payment table - payment records",
+          "inventory table - available film copies",
+          "store table - store locations",
+          "staff table - employee information",
+          "address, city, country tables - location hierarchy"
+        ],
+        "dependencies": [
+          "Foreign key constraints between related tables",
+          "Triggers for maintaining last_update timestamps",
+          "Views for business logic (customer_list, film_list, etc.)",
+          "Stored procedures for rental operations"
+        ],
+        "complexity": "Medium-High - Well-structured relational schema with proper normalization, constraints, and business logic",
+        "notes": "Follows database design best practices with proper indexing, referential integrity, and denormalization where appropriate for performance"
+      }
+    },
+    {
+      "file": "postgres-sakila-db/postgres-sakila-schema.sql",
+      "status": "success",
+      "tokens_used": 4312,
+      "analysis": {
+        "purpose": "PostgreSQL-specific implementation of the Sakila database schema, adapted from the MySQL version with PostgreSQL-specific syntax and features.",
+        "components": [
+          "Same table structure as MySQL version",
+          "PostgreSQL-specific data types (e.g., SERIAL for auto-increment)",
+          "PostgreSQL sequences for ID generation",
+          "PostgreSQL-specific functions and triggers"
+        ],
+        "dependencies": [
+          "PostgreSQL 9.0+ for full feature support",
+          "Uses PostgreSQL-specific syntax for constraints and indexes"
+        ],
+        "complexity": "Medium-High - Similar complexity to MySQL version with platform-specific adaptations",
+        "notes": "Demonstrates how to adapt a schema across different SQL dialects while maintaining the same logical structure"
+      }
+    }
+  ],
+  "statistics": {
+    "total_tokens_processed": 245678,
+    "successful_analyses": 34,
+    "failed_analyses": 1,
+    "average_file_size": 282187
+  },
+  "extraction_info": {
+    "timestamp": "2025-11-18T10:30:00.123456",
+    "total_files_analyzed": 35
+  }
+}
